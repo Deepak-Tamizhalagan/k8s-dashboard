@@ -20,6 +20,7 @@ You will need a bearer token to access the dashboard. Open a 2nd terminal window
 ```
 kubectl -n default create token admin-user
 ```
-
+![alt text](image.png)
+![alt text](image-1.png)
 
 
